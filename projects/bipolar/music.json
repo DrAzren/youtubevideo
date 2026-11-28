@@ -1,0 +1,11 @@
+{
+  "note": "Music sections for tools/mix.py when PROJECT=projects/bipolar: [scene_id or null, offset from scene start (s), file in video/assets/audio/music/, source offset (s), gain dB]. Arc: mystery -> discovery -> hope.",
+  "sections": [
+    [null, 0.0, "tyops_doc.mp3", 0.0, 0],
+    ["s04", -1.0, "tyops_cine.mp3", 0.0, 0],
+    ["s09", -1.5, "cinemusic01.mp3", 8.0, -2],
+    ["s15", -1.0, "univ_soft.mp3", 0.0, 0],
+    ["s20", -0.5, "tyops_cine02.mp3", 0.0, -1],
+    ["s24", -1.0, "emopiano2.mp3", 0.0, 0]
+  ]
+}

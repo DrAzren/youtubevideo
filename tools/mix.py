@@ -4,9 +4,13 @@ import json, subprocess, os, numpy as np, soundfile as sf
 from scipy import signal
 
 R = '/home/user/youtubevideo/'
+# PROJECT=projects/bipolar -> that project's plan/work/release; default = the original schizophrenia layout
+PROJ = os.environ.get('PROJECT', '').strip('/')
+PR = R + PROJ + '/' if PROJ else R            # project root (video/, work/)
+STEMS = PR + ('release/stems/' if PROJ else 'deliverables/stems/')
 SR = 48000
 import json as _j
-_PLAN = _j.loads(open(R + 'video/assets/js/plan.js').read().split('=', 1)[1].rstrip().rstrip(';'))
+_PLAN = _j.loads(open(PR + 'video/assets/js/plan.js').read().split('=', 1)[1].rstrip().rstrip(';'))
 DUR = _PLAN['duration']
 SC = {x['id']: x['start'] for x in _PLAN['scenes']}
 N = int(DUR * SR)
@@ -255,7 +259,7 @@ def make(name, k):
     raise KeyError(name)
 
 # ---------------- build SFX bus ----------------
-cues = json.load(open(R + 'work/sfx_cues.json'))
+cues = json.load(open(PR + 'work/sfx_cues.json'))
 sfx = np.zeros((N + SR * 6, 2))
 count = {}
 LEVEL = db(-12)  # SFX sit well under the voice
@@ -268,20 +272,25 @@ sfx = sfx[:N]
 sfx = lp(hp(sfx, 40), 15000)
 
 # ---------------- narration ----------------
-vo_m, sr = sf.read(R + 'work/narr_clean.wav', dtype='float32')
+vo_m, sr = sf.read(PR + 'work/narr_clean.wav', dtype='float32')
 assert sr == SR
 vo = np.zeros((N, 2)); vo[:len(vo_m)] = st(vo_m[:N])
 
 # ---------------- music bed ----------------
 M = R + 'video/assets/audio/music/'
 # music sections follow the story chapters (anchored to scene starts)
-_st = [0.0, SC['s04'] + 2.0, SC['s07'] - 3.0, SC['s10'] - 1.7, SC['s15'] - 8.8, SC['s19'] - 2.0, DUR]
-_src = [('tyops_doc.mp3', 0.0, 0), ('tyops_cine.mp3', 0.0, 0), ('cinemusic01.mp3', 8.0, -2),
-        ('tyops_cine02.mp3', 0.0, -1), ('univ_soft.mp3', 0.0, 0), ('emopiano2.mp3', 0.0, 0)]
+if PROJ:  # project music map: {"sections": [[scene_id|null, offset_s, file, src_offset, gain_db], ...]}
+    _mm = json.load(open(PR + 'music.json'))['sections']
+    _st = [(SC[a] if a else 0.0) + o for a, o, *_ in _mm] + [DUR]
+    _src = [(f, so, g) for _, _, f, so, g in _mm]
+else:
+    _st = [0.0, SC['s04'] + 2.0, SC['s07'] - 3.0, SC['s10'] - 1.7, SC['s15'] - 8.8, SC['s19'] - 2.0, DUR]
+    _src = [('tyops_doc.mp3', 0.0, 0), ('tyops_cine.mp3', 0.0, 0), ('cinemusic01.mp3', 8.0, -2),
+            ('tyops_cine02.mp3', 0.0, -1), ('univ_soft.mp3', 0.0, 0), ('emopiano2.mp3', 0.0, 0)]
 SEGS = []  # file, timeline start, source offset, duration, fade in, fade out, gain dB
 for k, (f, off, g) in enumerate(_src):
-    d = (_st[k + 1] - _st[k]) + (5.0 if k < 5 else 0.0)
-    SEGS.append((f, _st[k], off, round(d, 2), 3.0 if k == 0 else 4.0, 5.0 if k < 5 else 4.5, g))
+    d = (_st[k + 1] - _st[k]) + (5.0 if k < len(_src) - 1 else 0.0)
+    SEGS.append((f, _st[k], off, round(d, 2), 3.0 if k == 0 else 4.0, 5.0 if k < len(_src) - 1 else 4.5, g))
 mus = np.zeros((N, 2))
 def lufs_gain(x, target=-20.0):
     # quick K-weighted-ish loudness proxy: RMS of high-passed signal
@@ -316,10 +325,9 @@ mus = mus * (base * duck)[:, None]
 # ---------------- master ----------------
 sfx = sfx * (1 - 0.3 * (1 - duck) / 0.55)[:, None]  # ~3 dB SFX dip under speech
 mix = vo + mus + sfx
-sf.write(R + 'deliverables/stems/sfx.wav', sfx.astype(np.float32), SR, subtype='PCM_24')
-os.makedirs(R + 'deliverables/stems', exist_ok=True)
-sf.write(R + 'work/mix_pre.wav', mix.astype(np.float32), SR, subtype='FLOAT')
-sf.write(R + 'deliverables/stems/music_bed.wav', mus.astype(np.float32), SR, subtype='PCM_24')
-sf.write(R + 'deliverables/stems/sfx.wav', sfx.astype(np.float32), SR, subtype='PCM_24')
-sf.write(R + 'deliverables/stems/narration_clean.wav', vo.astype(np.float32), SR, subtype='PCM_24')
+os.makedirs(STEMS, exist_ok=True)
+sf.write(PR + 'work/mix_pre.wav', mix.astype(np.float32), SR, subtype='FLOAT')
+sf.write(STEMS + 'music_bed.wav', mus.astype(np.float32), SR, subtype='PCM_24')
+sf.write(STEMS + 'sfx.wav', sfx.astype(np.float32), SR, subtype='PCM_24')
+sf.write(STEMS + 'narration_clean.wav', vo.astype(np.float32), SR, subtype='PCM_24')
 print('peak pre', 20 * np.log10(np.abs(mix).max()))

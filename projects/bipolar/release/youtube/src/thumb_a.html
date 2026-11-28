@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.half { position: absolute; top: 0; bottom: 0; width: 640px; overflow: hidden; }
+.half img { position: absolute; top: 0; height: 720px; width: 1280px; object-fit: cover; }
+.L { left: 0; } .L img { left: -250px; filter: saturate(1.15) brightness(1.05); }
+.R { left: 640px; } .R img { left: -430px; filter: saturate(.55) brightness(.72) hue-rotate(-8deg); }
+.tintL { position: absolute; left: 0; top: 0; width: 640px; height: 720px; background: linear-gradient(90deg, rgba(201,140,40,.22), rgba(201,140,40,0)); }
+.tintR { position: absolute; left: 640px; top: 0; width: 640px; height: 720px; background: linear-gradient(270deg, rgba(30,70,90,.5), rgba(30,70,90,.1)); }
+.mid { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background: linear-gradient(180deg, rgba(8,13,26,0) 35%, rgba(8,13,26,.9) 78%); }
+.div { position: absolute; left: 637px; top: 0; width: 6px; height: 720px; background: #e3c98f; box-shadow: 0 0 24px rgba(227,201,143,.8); }
+.lab { top: 40px; font: 900 44px Inter; letter-spacing: .06em; padding: 8px 18px; border-radius: 8px; }
+.l1 { left: 40px; background: #e3c98f; color: #0b1629; }
+.l2 { right: 40px; background: #7fb3ae; color: #0b1629; }
+.big { left: 0; right: 0; top: 432px; text-align: center; font: 900 168px/1 "Playfair Display"; color: #f5eedf; letter-spacing: .02em; text-shadow: 0 8px 30px rgba(0,0,0,.8); }
+.q { left: 0; right: 0; top: 610px; text-align: center; font: 800 44px Inter; color: #e3c98f; text-shadow: 0 3px 14px rgba(0,0,0,.9); }
+</style></head><body><div class="stage">
+<div class="half L"><img src="../../../video/assets/vid/r1_manic_last.jpg"></div>
+<div class="half R"><img src="../../../video/assets/vid/r2_bed_last.jpg"></div>
+<div class="tintL"></div><div class="tintR"></div><div class="mid"></div><div class="div"></div>
+<div class="abs lab l1">3 MALAM TAK TIDUR</div>
+<div class="abs lab l2">2 BULAN KEMUDIAN</div>
+<div class="abs big">BIPOLAR</div>
+<div class="abs q">Satu orang. Dua kutub.</div>
+</div></body></html>

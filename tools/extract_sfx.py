@@ -1,6 +1,8 @@
 import json, sys, os, glob
 from playwright.sync_api import sync_playwright
-root = '/home/user/youtubevideo/video'
+PROJ = os.environ.get('PROJECT', '').strip('/')
+PR = '/home/user/youtubevideo/' + (PROJ + '/' if PROJ else '')
+root = PR + 'video'
 exe = None
 for c in glob.glob('/opt/pw-browsers/chromium*/chrome-linux*/chrome') + glob.glob('/opt/pw-browsers/chromium'):
     if os.path.isfile(c): exe = c; break
@@ -15,6 +17,6 @@ with sync_playwright() as p:
     sfx = pg.evaluate('window.__SFX')
     b.close()
 print('errors:', errs[:5])
-json.dump(sfx, open('/home/user/youtubevideo/work/sfx_cues.json', 'w'), indent=0)
+json.dump(sfx, open(PR + 'work/sfx_cues.json', 'w'), indent=0)
 from collections import Counter
 print(len(sfx), Counter(s['name'] for s in sfx).most_common())
