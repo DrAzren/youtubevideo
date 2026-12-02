@@ -1,7 +1,7 @@
 #!/bin/bash
 # Bipolar narration: per-part loudness match -> concat (0.45 s gap) -> light voice chain -> 2-pass loudnorm -16 LUFS / -1.5 dBTP
 set -e
-P=/home/user/youtubevideo/projects/bipolar
+P=/home/user/youtubevideo/${PROJECT:-projects/bipolar}
 S=$P/assets/src; W=$P/work
 norm() { # in out
   J=$(ffmpeg -hide_banner -i $1 -af loudnorm=I=-18:TP=-3:LRA=9:print_format=json -f null - 2>&1 | sed -n '/{/,/}/p')

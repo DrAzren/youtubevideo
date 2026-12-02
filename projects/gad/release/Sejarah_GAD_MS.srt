@@ -1,0 +1,592 @@
+1
+00:00:00,140 --> 00:00:01,811
+Bayangkan seorang wanita...
+
+2
+00:00:02,142 --> 00:00:04,924
+setiap pagi, sebelum dia buka mata pun,
+
+3
+00:00:04,944 --> 00:00:06,675
+kepala dia dah mula berfikir.
+
+4
+00:00:06,925 --> 00:00:08,916
+Macam mana kalau anak aku sakit hari ni?
+
+5
+00:00:09,107 --> 00:00:10,768
+Macam mana kalau aku buat silap di tempat
+
+6
+00:00:10,788 --> 00:00:13,029
+kerja? Macam mana kalau duit tak cukup
+
+7
+00:00:13,049 --> 00:00:13,700
+bulan ni?
+
+8
+00:00:14,070 --> 00:00:15,901
+Tak ada apa-apa yang berlaku pun.
+
+9
+00:00:16,112 --> 00:00:18,283
+Tapi dada dia rasa ketat.
+
+10
+00:00:18,413 --> 00:00:20,595
+Bahu dia tegang. Malam,
+
+11
+00:00:20,615 --> 00:00:22,206
+dia baring berjam-jam,
+
+12
+00:00:22,256 --> 00:00:23,987
+tapi otak dia tak berhenti.
+
+13
+00:00:24,318 --> 00:00:25,548
+Orang sekeliling kata,
+
+14
+00:00:25,679 --> 00:00:27,620
+"Alah, jangan fikir sangat.
+
+15
+00:00:27,640 --> 00:00:29,151
+Semua orang pun risau."
+
+16
+00:00:29,321 --> 00:00:31,543
+Tapi kalau risau ni berlaku hampir setiap
+
+17
+00:00:31,563 --> 00:00:33,414
+hari, berbulan-bulan...
+
+18
+00:00:33,724 --> 00:00:35,856
+adakah itu masih risau biasa?
+
+19
+00:00:36,126 --> 00:00:38,168
+Hari ni kita kenal keadaan ni sebagai
+
+20
+00:00:38,188 --> 00:00:40,359
+generalized anxiety disorder,
+
+21
+00:00:40,389 --> 00:00:42,881
+atau gangguan kebimbangan menyeluruh.
+
+22
+00:00:42,971 --> 00:00:45,233
+Tapi manusia ambil masa lebih dua ribu
+
+23
+00:00:45,253 --> 00:00:46,884
+tahun untuk memahaminya.
+
+24
+00:00:47,114 --> 00:00:48,725
+Jom kita tengok sejarahnya.
+
+25
+00:00:49,516 --> 00:00:51,607
+Kisah ni bermula di Rom purba.
+
+26
+00:00:51,858 --> 00:00:54,459
+Ahli falsafah Cicero membezakan dua jenis
+
+27
+00:00:54,479 --> 00:00:56,381
+rasa bimbang. "Angor",
+
+28
+00:00:56,401 --> 00:00:58,652
+iaitu rasa takut yang datang sekejap.
+
+29
+00:00:58,723 --> 00:01:01,665
+Dan "anxietas", rasa bimbang yang menetap
+
+30
+00:01:01,685 --> 00:01:04,126
+dan berpanjangan. Inilah antara catatan
+
+31
+00:01:04,146 --> 00:01:06,688
+terawal yang membezakan rasa takut biasa
+
+32
+00:01:06,708 --> 00:01:08,800
+dengan kebimbangan yang berterusan.
+
+33
+00:01:08,970 --> 00:01:12,833
+Pada tahun 1621, seorang sarjana Inggeris,
+
+34
+00:01:12,853 --> 00:01:15,174
+Robert Burton, menerbitkan buku tebal
+
+35
+00:01:15,194 --> 00:01:17,746
+bertajuk "The Anatomy of Melancholy".
+
+36
+00:01:17,936 --> 00:01:19,307
+Antara yang dia terangkan:
+
+37
+00:01:19,397 --> 00:01:21,689
+rasa takut tanpa sebab yang jelas,
+
+38
+00:01:21,779 --> 00:01:23,160
+jantung berdebar-debar,
+
+39
+00:01:23,180 --> 00:01:24,491
+dan susah tidur.
+
+40
+00:01:25,562 --> 00:01:27,593
+Kemudian, abad kesembilan belas.
+
+41
+00:01:27,764 --> 00:01:31,226
+Pada tahun 1869, doktor Amerika,
+
+42
+00:01:31,246 --> 00:01:33,528
+George Beard, memperkenalkan istilah
+
+43
+00:01:33,548 --> 00:01:36,279
+"neurasthenia", atau keletihan saraf.
+
+44
+00:01:36,490 --> 00:01:39,021
+Ia jadi label untuk macam-macam simptom:
+
+45
+00:01:39,152 --> 00:01:41,614
+letih, berdebar, susah tidur,
+
+46
+00:01:41,634 --> 00:01:42,564
+dan risau.
+
+47
+00:01:42,694 --> 00:01:46,757
+Pada tahun 1871, doktor Jacob Da Costa pula
+
+48
+00:01:46,777 --> 00:01:49,299
+menerangkan askar Perang Saudara Amerika
+
+49
+00:01:49,319 --> 00:01:51,401
+yang jantungnya berdebar-debar dan sesak
+
+50
+00:01:51,421 --> 00:01:53,942
+nafas, walaupun jantung mereka sebenarnya
+
+51
+00:01:53,962 --> 00:01:56,634
+sihat. Dia panggil "irritable heart".
+
+52
+00:01:56,805 --> 00:01:57,925
+Hari ni kita faham,
+
+53
+00:01:57,945 --> 00:02:01,017
+banyak simptom ini berkait rapat dengan kebimbangan.
+
+54
+00:02:02,208 --> 00:02:06,131
+Titik penting datang pada tahun 1895.
+
+55
+00:02:06,151 --> 00:02:08,833
+Sigmund Freud mencadangkan supaya "anxiety
+
+56
+00:02:08,853 --> 00:02:11,715
+neurosis", atau neurosis kebimbangan,
+
+57
+00:02:11,735 --> 00:02:14,047
+dipisahkan daripada neurasthenia.
+
+58
+00:02:14,257 --> 00:02:16,719
+Dia menerangkan rasa bimbang yang sentiasa
+
+59
+00:02:16,739 --> 00:02:18,420
+menunggu sesuatu yang buruk,
+
+60
+00:02:18,440 --> 00:02:20,842
+serangan cemas, dan simptom badan seperti
+
+61
+00:02:20,862 --> 00:02:22,373
+berdebar dan berpeluh.
+
+62
+00:02:23,164 --> 00:02:24,905
+Banyak teori Freud tentang punca
+
+63
+00:02:24,925 --> 00:02:27,096
+kebimbangan dah tak diterima hari ini.
+
+64
+00:02:27,207 --> 00:02:29,628
+Tapi penerangan simptomnya sangat hampir
+
+65
+00:02:29,648 --> 00:02:31,519
+dengan apa yang kita kenal sekarang.
+
+66
+00:02:31,890 --> 00:02:33,461
+Sekarang, rawatan.
+
+67
+00:02:33,691 --> 00:02:37,714
+Pada tahun 1955, ubat meprobamate
+
+68
+00:02:37,734 --> 00:02:39,856
+dilancarkan di Amerika dengan nama
+
+69
+00:02:39,876 --> 00:02:42,338
+"Miltown". Ia jadi ubat penenang yang
+
+70
+00:02:42,358 --> 00:02:45,269
+sangat popular, sampai jadi fenomena budaya.
+
+71
+00:02:45,620 --> 00:02:47,201
+Kemudian datang ubat golongan
+
+72
+00:02:47,221 --> 00:02:51,764
+benzodiazepine. Librium pada tahun 1960,
+
+73
+00:02:51,784 --> 00:02:55,647
+dan Valium pada tahun 1963.
+
+74
+00:02:55,667 --> 00:02:57,729
+Valium pernah jadi antara ubat yang paling
+
+75
+00:02:57,749 --> 00:02:59,640
+banyak dipreskripsi di Amerika.
+
+76
+00:02:59,850 --> 00:03:01,341
+Tapi lama-kelamaan,
+
+77
+00:03:01,371 --> 00:03:03,382
+doktor sedar satu masalah besar.
+
+78
+00:03:03,593 --> 00:03:05,294
+Ubat jenis ini boleh menyebabkan
+
+79
+00:03:05,314 --> 00:03:07,385
+kebergantungan jika diambil lama.
+
+80
+00:03:07,596 --> 00:03:08,706
+Sebab tu hari ini,
+
+81
+00:03:08,777 --> 00:03:11,138
+benzodiazepine biasanya digunakan untuk
+
+82
+00:03:11,158 --> 00:03:12,559
+tempoh singkat sahaja,
+
+83
+00:03:12,579 --> 00:03:14,050
+dengan pemantauan doktor.
+
+84
+00:03:15,101 --> 00:03:17,563
+Habis tu, bila pula nama "generalized
+
+85
+00:03:17,583 --> 00:03:19,294
+anxiety disorder" muncul?
+
+86
+00:03:19,665 --> 00:03:24,508
+Pada tahun 1980, manual diagnosis DSM-III
+
+87
+00:03:24,528 --> 00:03:27,300
+memecahkan neurosis kebimbangan kepada dua.
+
+88
+00:03:27,490 --> 00:03:29,452
+Pertama, panic disorder,
+
+89
+00:03:29,472 --> 00:03:32,083
+iaitu serangan panik yang datang tiba-tiba.
+
+90
+00:03:32,314 --> 00:03:34,976
+Kedua, generalized anxiety disorder,
+
+91
+00:03:34,996 --> 00:03:37,457
+iaitu kebimbangan yang berterusan tentang
+
+92
+00:03:37,477 --> 00:03:38,548
+banyak perkara.
+
+93
+00:03:38,778 --> 00:03:41,190
+Pada mulanya, tempohnya hanya sebulan.
+
+94
+00:03:41,340 --> 00:03:45,403
+Pada tahun 1987, ia dipanjangkan kepada
+
+95
+00:03:45,423 --> 00:03:47,605
+enam bulan, dan risau yang berlebihan
+
+96
+00:03:47,625 --> 00:03:49,396
+dijadikan ciri utamanya.
+
+97
+00:03:50,147 --> 00:03:53,219
+Sekarang, satu salah faham yang sangat biasa.
+
+98
+00:03:53,609 --> 00:03:55,971
+Ramai orang fikir anxiety ni cuma kuat
+
+99
+00:03:55,991 --> 00:03:58,092
+risau, dan akan hilang kalau kita fikir
+
+100
+00:03:58,112 --> 00:04:01,104
+positif. Itu tak tepat.
+
+101
+00:04:01,335 --> 00:04:02,716
+Semua orang risau.
+
+102
+00:04:02,736 --> 00:04:05,127
+Itu normal. Tapi dalam GAD,
+
+103
+00:04:05,278 --> 00:04:06,799
+risau tu berlebihan,
+
+104
+00:04:06,819 --> 00:04:09,521
+susah dikawal, dan berlaku hampir setiap
+
+105
+00:04:09,541 --> 00:04:11,952
+hari sekurang-kurangnya enam bulan.
+
+106
+00:04:12,203 --> 00:04:14,134
+Ia juga datang dengan simptom badan:
+
+107
+00:04:14,264 --> 00:04:16,205
+gelisah, cepat letih,
+
+108
+00:04:16,225 --> 00:04:18,457
+susah fokus, mudah marah,
+
+109
+00:04:18,487 --> 00:04:20,778
+otot tegang, dan susah tidur.
+
+110
+00:04:21,029 --> 00:04:23,371
+Jadi, tolong jangan cakap "kau ni lemah
+
+111
+00:04:23,391 --> 00:04:26,162
+semangat" atau "kau ni terlalu fikir".
+
+112
+00:04:26,453 --> 00:04:29,305
+Ia satu keadaan perubatan yang boleh dirawat.
+
+113
+00:04:29,975 --> 00:04:32,557
+Hari ni, kajian antarabangsa menganggarkan
+
+114
+00:04:32,577 --> 00:04:35,159
+sekitar empat dalam setiap seratus orang
+
+115
+00:04:35,179 --> 00:04:37,611
+akan mengalami GAD dalam hidup mereka.
+
+116
+00:04:37,901 --> 00:04:39,432
+Ia lebih kerap pada wanita.
+
+117
+00:04:39,783 --> 00:04:42,224
+Rawatannya ada. Terapi kognitif tingkah
+
+118
+00:04:42,244 --> 00:04:45,547
+laku, atau CBT, membantu kita kenal dan
+
+119
+00:04:45,567 --> 00:04:49,430
+ubah corak risau. Ubat seperti SSRI dan
+
+120
+00:04:49,450 --> 00:04:51,281
+SNRI boleh membantu,
+
+121
+00:04:51,311 --> 00:04:53,793
+dan perlu dimulakan serta dihentikan dengan
+
+122
+00:04:53,813 --> 00:04:56,455
+nasihat doktor. Teknik pernafasan,
+
+123
+00:04:56,475 --> 00:04:58,496
+senaman, tidur yang cukup,
+
+124
+00:04:58,516 --> 00:05:00,918
+kurangkan kafein, dan sokongan keluarga
+
+125
+00:05:00,938 --> 00:05:02,329
+juga sangat penting.
+
+126
+00:05:02,539 --> 00:05:03,940
+Dengan rawatan yang betul,
+
+127
+00:05:03,960 --> 00:05:06,142
+ramai pesakit boleh kembali tenang,
+
+128
+00:05:06,162 --> 00:05:08,393
+berfungsi, dan menikmati hidup.
+
+129
+00:05:09,124 --> 00:05:10,525
+Dari Cicero di Rom,
+
+130
+00:05:10,545 --> 00:05:11,886
+ke Freud di Vienna,
+
+131
+00:05:11,906 --> 00:05:14,137
+sampai ke manual diagnosis moden.
+
+132
+00:05:14,247 --> 00:05:16,429
+Perjalanan memahami kebimbangan ni ambil
+
+133
+00:05:16,449 --> 00:05:18,370
+masa lebih dua ribu tahun.
+
+134
+00:05:18,390 --> 00:05:20,152
+Dalam buku saya, "Dr,
+
+135
+00:05:20,172 --> 00:05:21,382
+Saya Boleh Sembuh Ke?",
+
+136
+00:05:21,553 --> 00:05:23,654
+saya ada kongsikan tentang anxiety dan
+
+137
+00:05:23,674 --> 00:05:25,556
+perjalanan pemulihan pesakit,
+
+138
+00:05:25,576 --> 00:05:27,657
+supaya lebih ramai orang faham apa
+
+139
+00:05:27,677 --> 00:05:29,248
+sebenarnya yang mereka lalui.
+
+140
+00:05:29,498 --> 00:05:31,940
+Kalau anda atau ahli keluarga rasa risau
+
+141
+00:05:31,960 --> 00:05:34,092
+yang berlebihan hampir setiap hari,
+
+142
+00:05:34,202 --> 00:05:35,623
+sampai mengganggu tidur,
+
+143
+00:05:35,643 --> 00:05:37,154
+kerja atau hubungan,
+
+144
+00:05:37,224 --> 00:05:39,186
+boleh datang buat saringan dan konsultasi
+
+145
+00:05:39,206 --> 00:05:40,927
+bersama saya, Dr Azren,
+
+146
+00:05:40,947 --> 00:05:42,518
+di klinik saya di Nilai.
+
+147
+00:05:42,688 --> 00:05:44,899
+Ada soalan? Tanya di ruangan komen.
+
+148
+00:05:44,930 --> 00:05:45,680
+Take care.
+
